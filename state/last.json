@@ -1,22 +1,18 @@
 {
   "version": 1,
-  "date": "2026-11-18",
-  "captured_at": "2026-11-18T08:09:01+09:00",
+  "date": "2026-12-18",
+  "captured_at": "2026-12-18T07:00:23+09:00",
   "repos": [
-    "elementalsouls/claude-bughunter",
-    "mvanhorn/last30days-skill",
-    "alibaba/open-code-review",
-    "tencent/loopforge",
-    "dream-num/univer",
-    "getarcaneapp/arcane",
-    "google-labs-code/stitch-skills",
-    "cursor/plugins",
-    "obra/superpowers",
-    "ag-ui-protocol/ag-ui",
-    "backnotprop/plannotator",
-    "sveltejs/svelte",
-    "affaan-m/ecc",
-    "jingyaogong/minimind",
-    "google-research/paper-orchestra"
+    "openai/plugins",
+    "mattpocock/skills",
+    "shanraisshan/claude-code-best-practice",
+    "google-gemini/gemini-skills",
+    "danieldaeschle/rusty-teams",
+    "gofiber/fiber",
+    "commaai/openpilot",
+    "aquasecurity/trivy",
+    "zaneris/passenger",
+    "bittersecurity/decepticon",
+    "obra/superpowers"
   ]
 }
