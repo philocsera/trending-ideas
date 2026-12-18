@@ -1,159 +1,195 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T07:00:23+09:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:01:10+09:00",
   "source": "github.com/trending?since=daily",
   "is_baseline": false,
-  "trending_count": 11,
-  "new_count": 10,
+  "trending_count": 13,
+  "new_count": 6,
   "new_repos": [
     {
-      "rank": 1,
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "description_ko": "OpenAI 플러그인 관련 저장소입니다.",
-      "language": "JavaScript",
-      "stars": 11145,
-      "stars_today": 1238,
-      "topics": [],
-      "ideas": [
-        {"title":"팀용 AI 도구 승인 카탈로그","target_user":"사내 AI 도구를 도입하는 IT·보안팀","what":"승인된 AI 플러그인과 권한 범위를 검색·배포하고 사용 현황을 보여주는 내부 포털을 만든다.","why_now":"플러그인 기반 AI 사용이 늘어 도구 발견성과 보안 검토를 함께 해결해야 한다.","mvp":"플러그인 등록, 담당자 승인, 부서별 사용 링크만 제공한다.","difficulty":"보통","monetization":"좌석 수 기준 B2B 구독"},
-        {"title":"프롬프트 작업용 미니 플러그인 빌더","target_user":"노코드 자동화를 만드는 운영 담당자","what":"반복 업무 API를 폼으로 연결해 AI가 호출할 수 있는 작은 도구 정의를 생성한다.","why_now":"AI 에이전트 활용의 병목은 모델보다 조직 고유 업무 도구 연결에 있다.","mvp":"Webhook 한 개와 입력 스키마를 등록해 테스트 채팅에서 실행한다.","difficulty":"보통","monetization":"월간 실행 횟수 기반 과금"}
-      ]
-    },
-    {
       "rank": 2,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "description_ko": "실무 엔지니어를 위한 에이전트 스킬 모음입니다.",
-      "language": "Shell",
-      "stars": 350759,
-      "stars_today": 1341,
-      "topics": [],
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_ko": "코딩 에이전트가 지시한 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 도구.",
+      "language": "TypeScript",
+      "stars": 3902,
+      "stars_today": 768,
+      "topics": ["agent-skills", "claude-code", "claude-skills", "launch-video", "motion-design", "remotion"],
       "ideas": [
-        {"title":"레포별 AI 작업 규칙 점검기","target_user":"여러 서비스 저장소를 관리하는 테크 리드","what":"저장소의 에이전트 지침과 스킬을 읽고 누락된 테스트·보안·배포 규칙을 진단한다.","why_now":"AI 코딩 도입이 빨라질수록 팀별 작업 규칙을 코드처럼 관리할 필요가 커졌다.","mvp":"GitHub URL 하나를 입력받아 규칙 체크리스트와 PR용 제안을 출력한다.","difficulty":"쉬움","monetization":"조직 저장소 수 기준 구독"},
-        {"title":"온보딩 스킬 플레이북","target_user":"신입 개발자와 개발 교육 담당자","what":"코드베이스별 반복 작업을 단계형 스킬 카드로 만들어 실습과 검증 결과를 기록한다.","why_now":"문서보다 실행 가능한 에이전트 스킬 형식이 실제 업무 전수를 쉽게 만든다.","mvp":"한 저장소에 대해 개발 환경 설정·테스트 실행 카드 5개를 제공한다.","difficulty":"보통","monetization":"팀 교육 패키지 판매"}
-      ]
-    },
-    {
-      "rank": 3,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "description_ko": "바이브 코딩에서 에이전틱 엔지니어링으로 전환하는 실천 가이드입니다.",
-      "language": "HTML",
-      "stars": 72409,
-      "stars_today": 1270,
-      "topics": ["agentic-ai", "claude-code", "context-engineering", "vibe-coding"],
-      "ideas": [
-        {"title":"AI 코딩 PR 준비도 스코어","target_user":"AI로 코드를 작성하는 소규모 제품팀","what":"PR의 요구사항, 테스트, 변경 범위, 롤백 계획을 검사해 리뷰 전 준비도를 점수화한다.","why_now":"AI가 만든 변경은 빨라졌지만 맥락과 검증 누락을 초기에 잡는 일이 더 중요해졌다.","mvp":"Git diff와 PR 설명을 받아 네 가지 체크 항목을 표시한다.","difficulty":"보통","monetization":"GitHub App 월 구독"},
-        {"title":"에이전트 작업 회고 다이어리","target_user":"AI 코딩 습관을 개선하려는 개인 개발자","what":"세션별 지시, 실패, 수정 횟수를 기록해 더 좋은 작업 지시 템플릿을 추천한다.","why_now":"에이전트 활용 역량은 개인의 반복 가능한 작업 방식에서 차이가 난다.","mvp":"터미널 로그를 붙여넣으면 회고 요약과 다음 지시문을 만든다.","difficulty":"쉬움","monetization":"개인 Pro 구독"}
+        {
+          "title": "릴리스 노트 자동 데모 영상",
+          "target_user": "매주 제품 업데이트를 공지하는 1~5인 SaaS 팀",
+          "what": "GitHub 릴리스 노트와 제품 스크린샷을 넣으면 30초 분량의 자막·전환·음악이 포함된 업데이트 영상을 생성한다.",
+          "why_now": "에이전트가 코드 기반 모션 디자인을 지시할 수 있어 마케팅 영상 제작 비용을 기능 릴리스 단위로 낮출 수 있다.",
+          "mvp": "GitHub URL, 스크린샷 3장, 톤 선택을 받아 세로형 MP4 한 편을 렌더링한다.",
+          "difficulty": "보통",
+          "monetization": "월별 렌더링 크레딧과 브랜드 템플릿 유료 플랜."
+        },
+        {
+          "title": "오픈소스 체인지로그 트레일러",
+          "target_user": "Stars와 기여자를 늘리고 싶은 오픈소스 메인테이너",
+          "what": "PR·이슈·커밋 통계를 시각적 타임라인으로 바꿔 릴리스마다 공유할 수 있는 짧은 트레일러를 만든다.",
+          "why_now": "코드에서 영상 구성 요소를 반복 생성하는 방식은 릴리스 데이터가 정형화된 GitHub 프로젝트와 특히 잘 맞는다.",
+          "mvp": "공개 저장소 하나를 연결해 최근 30일 활동을 20초 영상으로 출력한다.",
+          "difficulty": "보통",
+          "monetization": "팀용 브랜드 키트와 예약 게시 기능을 구독으로 제공."
+        }
       ]
     },
     {
       "rank": 4,
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "description_ko": "Gemini API·SDK와 모델·에이전트 상호작용을 위한 스킬 모음입니다.",
-      "language": "Python",
-      "stars": 5900,
-      "stars_today": 242,
-      "topics": ["gemini", "gemini-api", "skills"],
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "description_ko": "PHP 인터프리터의 공식 소스 저장소.",
+      "language": "C",
+      "stars": 41975,
+      "stars_today": 41,
+      "topics": [],
       "ideas": [
-        {"title":"모델 교체 가능한 고객문의 자동화 키트","target_user":"AI 고객지원 자동화를 처음 만드는 스타트업","what":"동일한 업무 스킬을 여러 모델에 연결하고 답변 품질과 비용을 비교하는 템플릿을 제공한다.","why_now":"모델·SDK 선택지가 늘어 특정 공급자에 묶이지 않는 워크플로가 필요하다.","mvp":"FAQ 분류와 답변 생성 한 흐름을 두 모델에서 실행해 결과를 비교한다.","difficulty":"보통","monetization":"월간 평가 건수 기반 과금"},
-        {"title":"AI 기능 QA 시나리오 마켓","target_user":"LLM 기능을 출시하는 PM과 QA 엔지니어","what":"요약·분류·문서질의 같은 기능별 평가 프롬프트와 합격 기준을 공유·실행한다.","why_now":"에이전트 스킬의 재사용성이 커지며 기능 단위의 평가 자산도 표준화할 수 있다.","mvp":"CSV 테스트셋 업로드와 단일 모델 실행 리포트만 구현한다.","difficulty":"보통","monetization":"팀 워크스페이스 구독"}
-      ]
-    },
-    {
-      "rank": 5,
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "description_ko": "빠른 네이티브 Microsoft Teams 채팅 클라이언트입니다.",
-      "language": "Rust",
-      "stars": 3032,
-      "stars_today": 669,
-      "topics": ["ms-teams", "rust"],
-      "ideas": [
-        {"title":"회의 없는 상태공유 인박스","target_user":"Teams를 쓰는 원격 개발팀","what":"채널 대화를 오늘의 결정·막힘·담당자별 할 일로 압축해 개인별 읽기 전용 인박스로 만든다.","why_now":"메신저 피로가 커져 빠르고 집중된 업무 클라이언트 수요가 있다.","mvp":"한 채널의 최근 메시지에서 할 일과 결정만 추출한다.","difficulty":"보통","monetization":"사용자당 월 구독"},
-        {"title":"컴플라이언스 친화 채팅 아카이브 뷰어","target_user":"감사 요구가 있는 중소기업 운영팀","what":"기존 채팅 기록을 빠르게 검색하고 특정 프로젝트의 의사결정 타임라인으로 내보낸다.","why_now":"네이티브 클라이언트 흐름은 무거운 협업 도구의 검색 경험을 개선할 기회가 있다.","mvp":"기간·키워드 필터와 CSV 내보내기만 제공한다.","difficulty":"어려움","monetization":"보관 사용자 수 기준 과금"}
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "description_ko": "Express에서 영감을 받은 고성능 Go 웹 프레임워크입니다.",
-      "language": "Go",
-      "stars": 40942,
-      "stars_today": 388,
-      "topics": ["go", "performance", "rest-api", "web"],
-      "ideas": [
-        {"title":"이벤트 접수 API 스타터","target_user":"SaaS의 웹훅과 이벤트 수집을 만드는 백엔드 개발자","what":"고속 Go API, 서명 검증, 재시도 큐, 이벤트 조회 화면을 한 번에 제공하는 배포 템플릿을 만든다.","why_now":"AI·자동화 제품이 늘며 많은 외부 이벤트를 저비용으로 처리할 작은 백엔드가 필요하다.","mvp":"수신 엔드포인트, API 키 검증, SQLite 이벤트 로그를 제공한다.","difficulty":"보통","monetization":"호스팅형 월 구독"},
-        {"title":"지역 상점 실시간 재고 알림 API","target_user":"품절 알림을 붙이고 싶은 소형 온라인몰","what":"재고 변동을 빠르게 받아 고객 구독 채널로 알림을 보내는 경량 API 서비스다.","why_now":"고성능 단일 바이너리 서버는 작은 팀이 운영비를 낮추기 좋다.","mvp":"상품 하나의 재고 변경과 이메일 알림만 만든다.","difficulty":"보통","monetization":"알림 발송량 기반 과금"}
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "description_ko": "300개 이상 지원 차량의 운전자 보조 기능을 확장하는 로보틱스 운영체제입니다.",
-      "language": "Python",
-      "stars": 65254,
-      "stars_today": 264,
-      "topics": ["advanced-driver-assistance-systems", "driver-assistance-systems", "robotics"],
-      "ideas": [
-        {"title":"초보 운전자 주행 피드백 리포트","target_user":"운전 연습 중인 초보자와 운전학원","what":"스마트폰 센서 기반으로 급가감속·급회전 구간을 기록하고 안전 운전 습관 리포트를 제공한다.","why_now":"운전자 보조와 센서 데이터에 대한 관심이 높아져 비차량제어 영역의 안전 도구를 만들기 좋다.","mvp":"휴대폰 GPS로 한 번의 주행을 기록해 위험 구간 3개를 보여준다.","difficulty":"보통","monetization":"학원용 월 구독"},
-        {"title":"차량 호환 액세서리 커뮤니티","target_user":"커넥티드카 기기 구매 전 정보를 찾는 운전자","what":"차종별 장착 가능 기기와 실제 사용 후기, 설치 난이도를 구조화해 공유한다.","why_now":"다양한 차량 지원 데이터는 소비자용 호환성 정보 서비스로 확장될 수 있다.","mvp":"차종·연식별 액세서리 목록과 후기 등록만 제공한다.","difficulty":"쉬움","monetization":"제휴 판매 수수료"}
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "description_ko": "컨테이너·Kubernetes·코드·클라우드의 취약점, 설정 오류, 시크릿, SBOM을 찾는 보안 도구입니다.",
-      "language": "Go",
-      "stars": 40786,
-      "stars_today": 366,
-      "topics": ["containers", "devsecops", "kubernetes", "security", "vulnerability"],
-      "ideas": [
-        {"title":"배포 전 보안 한 장 리포트","target_user":"전담 보안팀이 없는 스타트업 개발팀","what":"CI 스캔 결과를 심각도, 실제 노출 여부, 담당자별 다음 행동으로 한 장에 정리해 준다.","why_now":"보안 검사는 널리 쓰이지만 경고를 우선순위화할 인력이 부족한 팀이 많다.","mvp":"Trivy JSON 한 개를 업로드해 상위 5개 조치 항목을 생성한다.","difficulty":"쉬움","monetization":"저장소 수 기준 구독"},
-        {"title":"SBOM 납품 패키저","target_user":"기업 고객에게 소프트웨어를 납품하는 개발사","what":"릴리스마다 SBOM과 오픈소스 라이선스 안내서를 자동 생성해 고객별 다운로드 링크로 제공한다.","why_now":"공급망 보안 요구가 확대되며 납품 문서 자동화가 바로 쓸모 있는 기능이 됐다.","mvp":"Git 태그를 입력하면 CycloneDX 파일과 PDF 요약을 만든다.","difficulty":"보통","monetization":"릴리스 건수 기반 과금"}
+        {
+          "title": "레거시 PHP 현대화 위험 지도",
+          "target_user": "오래된 PHP 서비스를 인수한 소규모 개발팀",
+          "what": "저장소를 스캔해 지원 종료 문법, 취약 의존성, PHP 버전 업그레이드 충돌 지점을 파일·수정 난이도별로 보여준다.",
+          "why_now": "언어 런타임 변화와 보안 요구가 누적된 PHP 서비스는 전면 재작성보다 위험 기반의 작은 이행 순서가 필요하다.",
+          "mvp": "GitHub 저장소를 분석해 PHP 8.x 호환성 경고와 우선순위 CSV를 만든다.",
+          "difficulty": "보통",
+          "monetization": "비공개 저장소 분석 좌석과 CI 차단 규칙을 유료 제공."
+        },
+        {
+          "title": "호스팅 이전 리허설 샌드박스",
+          "target_user": "공유 호스팅에서 클라우드로 옮기는 워드프레스·PHP 운영자",
+          "what": "PHP 버전, 확장 모듈, 환경변수를 선택해 새 런타임에서 애플리케이션이 깨지는 지점을 사전 점검하는 웹 도구다.",
+          "why_now": "인터프리터와 확장 모듈의 미세한 차이가 실제 배포 장애로 이어지므로 복제 가능한 검증 환경의 수요가 높다.",
+          "mvp": "Docker 기반으로 PHP 버전 두 개에서 기본 URL·CLI 스모크 테스트를 비교한다.",
+          "difficulty": "어려움",
+          "monetization": "프로젝트별 이전 보고서와 팀 협업 기능을 과금."
+        }
       ]
     },
     {
       "rank": 9,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "description_ko": "디버깅·프로파일러·DB 도구·AI 에이전트 도구를 갖춘 크로스플랫폼 C#·.NET IDE입니다.",
-      "language": "C#",
-      "stars": 2143,
-      "stars_today": 388,
-      "topics": ["csharp", "debugger", "dotnet", "ide", "mcp", "profiler"],
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "description_ko": "데이터와 AI 자산을 위한 개방형 멀티모달 카탈로그.",
+      "language": "Java",
+      "stars": 3963,
+      "stars_today": 112,
+      "topics": ["apache-iceberg", "apache-spark", "catalog-managed-tables", "delta-lake", "iceberg-rest-catalog", "unity-catalog"],
       "ideas": [
-        {"title":".NET 장애 재현 캡처 도구","target_user":"간헐적 오류를 재현하기 어려운 .NET 팀","what":"예외 전후의 요청, 로그, 메모리 요약을 한 묶음으로 기록해 로컬에서 재생 가능한 버그 패키지를 만든다.","why_now":"되돌아가는 디버깅과 프로파일링 기능이 복잡한 버그 조사 경험을 개선하고 있다.","mvp":"예외 발생 시 요청 메타데이터와 최근 로그를 ZIP으로 저장한다.","difficulty":"보통","monetization":"개발자 좌석 구독"},
-        {"title":"AI 코딩 에이전트용 .NET 프로젝트 지도","target_user":"큰 레거시 .NET 프로젝트를 맡은 개발자","what":"솔루션 구조, 의존성, 테스트 위치를 에이전트가 읽을 수 있는 짧은 컨텍스트 파일로 생성한다.","why_now":"AI 에이전트가 실제 코드베이스에서 유용하려면 IDE 수준의 정확한 구조 정보가 필요하다.","mvp":"csproj를 분석해 모듈 지도와 주요 명령어 Markdown을 만든다.","difficulty":"보통","monetization":"개인 Pro 라이선스"}
+        {
+          "title": "AI 학습데이터 사용허가 보드",
+          "target_user": "여러 부서의 CSV·문서·이미지로 AI PoC를 만드는 스타트업",
+          "what": "데이터셋별 소유자, 개인정보 여부, 모델 학습 허용 범위, 만료일을 한 화면에서 관리하고 요청·승인을 받는다.",
+          "why_now": "데이터와 AI 자산을 함께 카탈로그화하는 흐름 덕분에 단순 파일 목록을 넘어 사용 권한을 제품화할 수 있다.",
+          "mvp": "S3 또는 Google Drive 폴더를 연결해 데이터셋 카드와 승인 워크플로를 제공한다.",
+          "difficulty": "보통",
+          "monetization": "워크스페이스 좌석 및 감사 로그 보존 기간별 과금."
+        },
+        {
+          "title": "RAG 출처 신뢰도 배지",
+          "target_user": "사내 문서 기반 챗봇을 운영하는 데이터 팀",
+          "what": "챗봇 답변의 인용 문서가 최신인지, 소유자가 누구인지, 어떤 접근 등급인지 표시하는 경량 대시보드다.",
+          "why_now": "모델보다 데이터 출처와 거버넌스가 RAG 품질의 병목이 되면서 카탈로그 메타데이터의 재사용 가치가 커졌다.",
+          "mvp": "문서 1개 커넥터와 답변 로그 업로드로 최신성·출처 배지를 계산한다.",
+          "difficulty": "보통",
+          "monetization": "챗봇 인스턴스 수 기준 B2B 구독."
+        }
       ]
     },
     {
       "rank": 10,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "description_ko": "레드팀을 위한 자율 해킹 에이전트입니다.",
-      "language": "Python",
-      "stars": 19073,
-      "stars_today": 1432,
-      "topics": ["agent", "ai", "cybersecurity", "pentest", "pentesting"],
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_ko": "회의 봇 없이 로컬 SQLite와 개인 API 키로 동작하는 오픈소스 프라이버시 우선 AI 회의 노트.",
+      "language": "Rust",
+      "stars": 10510,
+      "stars_today": 16,
+      "topics": ["ai-notetaker", "byok", "gpui", "local-first", "mcp", "meeting-notes", "notetaking", "open-source", "privacy", "rust", "sqlite", "typescript", "whisper"],
       "ideas": [
-        {"title":"안전한 보안 훈련 시나리오 생성기","target_user":"사내 보안 교육을 운영하는 IT팀","what":"격리된 실습 환경용 피싱·권한관리·취약 설정 시나리오와 채점 체크리스트를 생성한다.","why_now":"자율 보안 에이전트의 관심이 높지만 실제 조직에는 안전한 교육·검증 환경이 먼저 필요하다.","mvp":"AWS 샌드박스용 설정 오류 과제 3개와 자동 채점만 제공한다.","difficulty":"보통","monetization":"교육 인원 기준 라이선스"},
-        {"title":"승인 기반 침투테스트 작업 보드","target_user":"외부 보안 컨설팅을 받는 스타트업","what":"테스트 범위, 사전 승인, 발견 항목, 수정 검증을 감사 가능한 작업 흐름으로 관리한다.","why_now":"AI 보안 도구 사용이 늘수록 허가된 범위와 결과 추적을 명확히 해야 한다.","mvp":"대상 자산 등록, 승인 버튼, 발견사항 티켓 연결만 만든다.","difficulty":"보통","monetization":"프로젝트당 과금"}
+        {
+          "title": "상담실 비공개 액션 아이템 노트",
+          "target_user": "민감한 고객 상담을 기록해야 하는 노무·법무·코칭 1인 사업자",
+          "what": "녹음과 요약을 로컬 장치에만 보관하고, 상담 후 할 일과 다음 약속만 구조화해 주는 데스크톱 앱이다.",
+          "why_now": "회의 봇과 클라우드 업로드를 피하는 local-first·BYOK 접근이 민감 대화 기록의 실용적 대안이 된다.",
+          "mvp": "로컬 음성 파일을 전사하고 날짜·고객별 액션 아이템을 SQLite에 저장한다.",
+          "difficulty": "보통",
+          "monetization": "기기당 일회성 라이선스와 암호화 백업 애드온."
+        },
+        {
+          "title": "개발자 스탠드업 로컬 요약기",
+          "target_user": "녹화본을 외부 AI에 올리기 어려운 보안팀·개발팀",
+          "what": "짧은 스탠드업 녹음에서 블로커, 담당자, 마감일만 추려 Jira·GitHub 이슈 초안으로 만든다.",
+          "why_now": "로컬 전사와 MCP 연동을 조합하면 보안 경계를 넘지 않고도 회의 후속 업무를 자동화할 수 있다.",
+          "mvp": "오디오 파일 하나를 받아 Markdown 요약과 GitHub 이슈 초안을 생성한다.",
+          "difficulty": "보통",
+          "monetization": "팀 동기화·이슈 연동을 좌석당 구독으로 제공."
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "description_ko": "Huawei Ascend에서 vLLM을 실행하기 위한 커뮤니티 유지 하드웨어 플러그인.",
+      "language": "Python",
+      "stars": 3503,
+      "stars_today": 30,
+      "topics": ["inference", "llm", "llm-serving", "llmops", "mlops", "model-serving", "transformer", "vllm"],
+      "ideas": [
+        {
+          "title": "GPU 대체 가능성 계산기",
+          "target_user": "LLM 추론 비용을 줄이려는 아시아권 스타트업의 인프라 담당자",
+          "what": "모델 크기, 동시 사용자, 목표 응답시간을 입력하면 여러 가속기에서의 예상 처리량·비용·마이그레이션 체크리스트를 비교한다.",
+          "why_now": "특정 하드웨어용 vLLM 플러그인의 성장은 모델 서빙 계층이 다중 가속기 환경으로 이동하고 있음을 보여준다.",
+          "mvp": "세 가지 모델과 두 가지 하드웨어 프로필의 비용·토큰 처리량 표를 제공한다.",
+          "difficulty": "보통",
+          "monetization": "벤치마크 리포트와 배포 설계 컨설팅을 유료화."
+        },
+        {
+          "title": "온프레미스 모델 서빙 점검표",
+          "target_user": "자체 GPU·가속기에서 사내 LLM을 처음 운영하는 IT 관리자",
+          "what": "드라이버, 메모리, 모델 포맷, 모니터링, 장애 전환 항목을 단계별로 확인하고 실행 명령을 생성한다.",
+          "why_now": "하드웨어 플러그인이 늘수록 설치 성공 여부가 모델보다 환경 조합에 좌우되어 운영 지식의 제품화 기회가 생긴다.",
+          "mvp": "하드웨어·OS·모델 선택 후 Markdown 점검표와 Docker Compose를 출력한다.",
+          "difficulty": "보통",
+          "monetization": "기업용 정책 템플릿과 지원 패키지 판매."
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "description_ko": "최신 물리 AI 모델을 연구·구현·학습·배포하기 위한 오픈소스 프레임워크.",
+      "language": "Python",
+      "stars": 3791,
+      "stars_today": 37,
+      "topics": ["cfd", "deep-learning", "machine-learning", "nvidia-gpu", "nvidia-warp", "pde", "physics", "physics-ai", "pytorch", "scientific-machine-learning", "sciml", "structural-engineering", "weather"],
+      "ideas": [
+        {
+          "title": "태양광 발전량 이상 예측 노트북",
+          "target_user": "소규모 태양광 발전소를 관리하는 운영사",
+          "what": "기상·인버터 데이터를 업로드하면 물리 제약을 반영해 다음 날 발전량 범위와 이상 가능성을 보여주는 분석 도구다.",
+          "why_now": "물리 법칙과 머신러닝을 결합한 모델은 데이터가 충분하지 않은 설비에서도 순수 예측 모델보다 신뢰할 만한 설명을 제공한다.",
+          "mvp": "공개 기상 데이터와 CSV 하나로 24시간 발전량 예측 그래프를 만든다.",
+          "difficulty": "어려움",
+          "monetization": "발전소별 월간 모니터링 리포트 구독."
+        },
+        {
+          "title": "실험실 CFD 결과 설명 카드",
+          "target_user": "유체 해석을 고객에게 설명해야 하는 엔지니어링 컨설턴트",
+          "what": "시뮬레이션 결과 파일을 읽어 핵심 위험 구간, 설계 변수 변화, 신뢰도 한계를 비전문가용 카드로 요약한다.",
+          "why_now": "Physics-AI는 고비용 해석을 보완하면서 반복 설계 결과를 빠르게 비교할 수 있어 설명 가능한 산출물 수요와 맞는다.",
+          "mvp": "2D CSV 필드 하나를 업로드해 히트맵과 세 개의 해석 문장을 생성한다.",
+          "difficulty": "어려움",
+          "monetization": "프로젝트별 리포트 내보내기 및 팀 워크스페이스 과금."
+        }
       ]
     }
   ]
