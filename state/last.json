@@ -1,20 +1,21 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "captured_at": "2026-12-19T07:01:10+09:00",
+  "date": "2026-12-20",
+  "captured_at": "2026-12-20T08:53:22+09:00",
   "repos": [
-    "mattpocock/skills",
+    "google/gnm",
     "leonxlnx/cinetic",
-    "openai/plugins",
-    "php/php-src",
-    "google-gemini/gemini-skills",
+    "sickn33/agentic-awesome-skills",
+    "hiveforensics-ai/knolo-core",
+    "mattpocock/skills",
     "commaai/openpilot",
-    "shanraisshan/claude-code-best-practice",
-    "obra/superpowers",
-    "unitycatalog/unitycatalog",
     "fastrepl/anarlog",
-    "aquasecurity/trivy",
-    "vllm-project/vllm-ascend",
-    "nvidia/physicsnemo"
+    "nvidia/physicsnemo",
+    "antirez/ds4",
+    "0x4m4/hexstrike-ai",
+    "seemoo-lab/openhaystack",
+    "immich-app/immich",
+    "google-gemini/gemini-skills",
+    "hkuds/vibe-trading"
   ]
 }

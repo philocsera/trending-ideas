@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:53:22+09:00",
+  "source": "github.com/trending?since=daily",
+  "is_baseline": false,
+  "trending_count": 14,
+  "new_count": 8,
+  "new_repos": [
+    {
+      "rank": 1,
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "description_ko": "GNM Head부터 시작하는 파라메트릭 인간 모델과 인식 스택을 위한 오픈 생태계입니다.",
+      "language": "Python",
+      "stars": 2915,
+      "stars_today": 329,
+      "topics": ["3dmm", "digital-human", "gnm", "parametric-model"],
+      "ideas": [
+        {"title":"소상공인용 3D 피팅 촬영 키트", "target_user":"온라인 의류 쇼핑몰을 운영하는 소상공인", "what":"휴대폰으로 고객의 정면·측면 사진을 받아 체형 파라미터를 만들고, 상품별 핏 예상 이미지를 보여주는 주문 전환 도구입니다.", "why_now":"파라메트릭 디지털 휴먼 모델이 복잡한 3D 제작 없이 개인화된 시각화를 가능하게 합니다.", "mvp":"상의 한 종류와 정면 사진만 지원하는 체형 분류·사이즈 추천 웹폼", "difficulty":"어려움", "monetization":"월 구독과 피팅 요청 건당 과금"},
+        {"title":"물리치료 홈운동 자세 리포터", "target_user":"비대면 운동 처방을 하는 물리치료사와 회원", "what":"운동 영상을 업로드하면 머리·관절 기준의 변화와 좌우 비대칭을 기록해 치료사가 확인할 리포트로 만듭니다.", "why_now":"디지털 휴먼·인식 스택 수요가 재활의 반복 측정 문제와 맞닿아 있습니다.", "mvp":"스쿼트 한 동작에서 머리·어깨 기울기만 시각화하는 업로드 페이지", "difficulty":"보통", "monetization":"치료사 계정당 월 구독"}
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_ko": "여러 AI 코딩 에이전트에서 재사용할 수 있는 대규모 스킬 카탈로그와 로컬 탐색 도구입니다.",
+      "language": "Python",
+      "stars": 52137,
+      "stars_today": 83,
+      "topics": ["agent-skills", "ai-agents", "ai-coding", "mcp", "skill-library"],
+      "ideas": [
+        {"title":"팀 전용 에이전트 스킬 레지스트리", "target_user":"사내 AI 코딩 도구를 여러 팀에 배포하는 개발 생산성 팀", "what":"사내 스킬을 승인·태그·버전 관리하고, 프로젝트의 언어와 정책에 맞는 스킬만 추천하는 내부 카탈로그입니다.", "why_now":"공개 스킬이 급증하면서 검증된 사내 사용법과 권한 범위를 분리할 필요가 커졌습니다.", "mvp":"Git 저장소의 SKILL.md를 색인해 검색·승인 상태·설치 명령을 제공", "difficulty":"보통", "monetization":"B2B 좌석당 구독 또는 셀프호스팅 라이선스"},
+        {"title":"스킬 실행 회고 대시보드", "target_user":"AI 에이전트를 운영하는 프리랜서 개발자", "what":"에이전트가 어떤 스킬을 언제 선택했고 성공·재작업이 얼마나 발생했는지 작업 로그에서 요약해 주는 개인 분석 도구입니다.", "why_now":"스킬 기반 워크플로가 보편화되며 프롬프트보다 재사용 절차의 품질을 측정할 시점입니다.", "mvp":"로컬 실행 로그를 읽어 스킬별 호출 수와 실패 키워드를 보여주는 CLI", "difficulty":"쉬움", "monetization":"개인 무료, 팀 분석 기능 유료"}
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "description_ko": "AI 에이전트가 검증 가능한 지식 이미지를 로컬에서 공유하고, 사용 근거를 증명하도록 하는 프레임워크입니다.",
+      "language": "JavaScript",
+      "stars": 443,
+      "stars_today": 12,
+      "topics": ["agent-skills", "knowledge-sharing", "local-first-ai", "mcp", "provenance"],
+      "ideas": [
+        {"title":"감사 가능한 사내 FAQ 팩", "target_user":"규정·보안 답변 근거를 남겨야 하는 중소기업 운영팀", "what":"사내 정책 문서를 해시로 고정한 지식 팩으로 만들고, AI 답변마다 참조한 팩 버전과 근거 문단을 함께 제공합니다.", "why_now":"생성형 AI 도입이 늘면서 답변의 출처와 변경 이력을 재현할 요구가 커졌습니다.", "mvp":"Markdown 문서를 해시·버전으로 묶고 질의 응답에 인용 링크를 붙이는 로컬 도구", "difficulty":"보통", "monetization":"팀별 월 구독과 감사 로그 보관 요금"},
+        {"title":"현장 정비 지식 USB", "target_user":"인터넷 연결이 제한된 설비 유지보수 기사", "what":"장비별 매뉴얼·점검표·고장 사례를 오프라인 지식 이미지로 배포하고 노트북에서 검색하게 하는 도구입니다.", "why_now":"로컬 우선·결정론적 지식 패키징은 망 분리 현장에 특히 적합합니다.", "mvp":"한 장비군의 PDF·Markdown을 USB용 검색 번들로 내보내기", "difficulty":"보통", "monetization":"장비 제조사 대상 패키지 제작비"}
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "description_ko": "Metal, CUDA, ROCm에서 DeepSeek 4 Flash·PRO를 로컬 추론하는 엔진입니다.",
+      "language": "C",
+      "stars": 24854,
+      "stars_today": 95,
+      "topics": [],
+      "ideas": [
+        {"title":"오프라인 회의록 비서", "target_user":"민감한 회의를 외부 AI에 올릴 수 없는 법무·인사 팀", "what":"회의 음성 전사본을 로컬 모델로 요약하고 결정 사항·담당자·기한만 추출해 암호화 폴더에 저장합니다.", "why_now":"Mac·GPU에서의 로컬 추론 성능이 현실적인 업무 도구 수준에 도달하고 있습니다.", "mvp":"텍스트 회의록 붙여넣기와 액션 아이템 JSON 추출만 지원", "difficulty":"보통", "monetization":"기기당 일회성 라이선스"},
+        {"title":"개발자용 사내 코드베이스 Q&A", "target_user":"폐쇄망에서 레거시 시스템을 유지보수하는 개발팀", "what":"저장소를 벡터 DB 없이 파일 단위로 색인해 로컬 LLM이 모듈 설명과 변경 영향 범위를 답하도록 합니다.", "why_now":"로컬 추론 엔진은 소스코드를 외부로 보내지 않는 AI 보조 도구의 기반이 됩니다.", "mvp":"한 Git 저장소의 파일 검색과 인용 포함 질의응답 CLI", "difficulty":"어려움", "monetization":"온프레미스 팀 라이선스"}
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents autonomously run cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research.",
+      "description_ko": "AI 에이전트가 보안 도구를 연결해 취약점 탐색과 보안 연구를 자동화하도록 하는 MCP 서버입니다.",
+      "language": "Python",
+      "stars": 15721,
+      "stars_today": 334,
+      "topics": ["ai-cybersecurity", "mcp", "mcp-server", "pentesting", "security"],
+      "ideas": [
+        {"title":"안전한 보안 점검 플레이북 생성기", "target_user":"보안 전담 인력이 없는 SaaS 스타트업", "what":"소유 도메인과 클라우드 계정을 확인한 뒤 읽기 전용 점검 항목, 담당자, 증적 수집 방법을 생성하는 방어형 보안 운영 도구입니다.", "why_now":"에이전트형 보안 자동화의 관심이 높지만 권한·범위 통제가 되는 실무 도구가 필요합니다.", "mvp":"도메인 소유 확인 후 OWASP 기반 체크리스트와 Jira 티켓 초안 생성", "difficulty":"보통", "monetization":"월간 점검 횟수 기반 구독"},
+        {"title":"버그바운티 리포트 중복 검사기", "target_user":"사내 보안팀과 버그바운티 프로그램 운영자", "what":"새로 접수된 취약점 설명을 과거 리포트와 비교해 유사 항목, 필요한 재현 정보, 안전한 분류 태그를 제안합니다.", "why_now":"취약점 도구 연결 흐름은 공격 실행보다 방어 조직의 트리아지 자동화에 안전하게 전용할 수 있습니다.", "mvp":"CSV 리포트 업로드 후 유사도 순위와 누락 필드 표시", "difficulty":"보통", "monetization":"프로그램 규모별 SaaS 구독"}
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "description_ko": "Apple의 Find My 네트워크를 이용해 개인 Bluetooth 기기를 추적하는 프레임워크입니다.",
+      "language": "Swift",
+      "stars": 14937,
+      "stars_today": 189,
+      "topics": ["airtag", "bluetooth", "find-my", "location-tracker", "offline-finding"],
+      "ideas": [
+        {"title":"공유 장비 반납 알림 태그", "target_user":"카메라·공구를 대여하는 소규모 스튜디오와 공방", "what":"공유 장비에 부착한 Bluetooth 태그의 마지막 위치와 반납 예정일을 함께 관리해 분실·미반납을 줄이는 서비스입니다.", "why_now":"개인용 위치 추적 기술을 소규모 자산 관리 문제에 가볍게 적용할 수 있습니다.", "mvp":"장비 목록, 태그 ID, 반납일, 마지막 확인 위치를 보여주는 모바일 웹", "difficulty":"보통", "monetization":"관리 장비 수 기준 월 구독"},
+        {"title":"행사용 분실물 귀가 지도", "target_user":"대학교 축제와 컨퍼런스 운영팀", "what":"등록된 태그 또는 QR 분실물의 발견 위치·보관소 이동 이력을 익명으로 기록하고 소유자가 수령 예약하게 합니다.", "why_now":"현장 인력의 수기 분실물 관리보다 위치·시간 기반의 자산 흐름이 훨씬 찾기 쉽습니다.", "mvp":"QR 스캔으로 발견 위치와 사진을 등록하는 운영자 화면", "difficulty":"쉬움", "monetization":"행사당 사용료"}
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "description_ko": "고성능 셀프호스팅 사진·영상 관리 솔루션입니다.",
+      "language": "TypeScript",
+      "stars": 122297,
+      "stars_today": 197,
+      "topics": ["backup-tool", "photo-gallery", "photos-management", "self-hosted", "videos"],
+      "ideas": [
+        {"title":"현장팀 사진 인수인계 앨범", "target_user":"매장·건설·시설 관리 현장팀", "what":"업무 사진을 개인 갤러리 대신 작업·장소·날짜별 공동 앨범에 자동 모으고, 인수인계 시점의 사진 묶음을 PDF로 내보냅니다.", "why_now":"셀프호스팅 미디어 관리 수요는 개인정보를 지키며 현장 증빙을 축적하려는 팀과 맞습니다.", "mvp":"프로젝트별 업로드·태그·주간 PDF 내보내기", "difficulty":"보통", "monetization":"저장 용량 기반 팀 구독"},
+        {"title":"가족 사진 정리 코치", "target_user":"수만 장의 사진을 정리하지 못한 가족 대표 사용자", "what":"중복·흐림·스크린샷을 우선 정리 대상으로 묶고, 연도별 대표 사진을 골라 가족 공유 앨범을 제안합니다.", "why_now":"대형 클라우드에 사진을 전부 맡기지 않으려는 사용자가 늘고 있습니다.", "mvp":"로컬 폴더 스캔 후 중복 후보와 삭제 전 미리보기 제공", "difficulty":"보통", "monetization":"데스크톱 앱 일회성 판매"}
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_ko": "개인 투자자를 위한 트레이딩 에이전트 프로젝트입니다.",
+      "language": "Python",
+      "stars": 40685,
+      "stars_today": 241,
+      "topics": ["ai-agent", "algorithmic-trading", "backtesting", "fintech", "quantitative-finance"],
+      "ideas": [
+        {"title":"투자 가설 백테스트 노트", "target_user":"규칙 기반 투자를 연습하는 개인 투자자", "what":"자연어로 쓴 매매 가설을 매수·매도 조건으로 구조화하고 과거 데이터에서 손익·낙폭·거래 횟수를 설명합니다.", "why_now":"개인 트레이딩 에이전트의 관심을 실제 주문보다 학습·검증 단계에 안전하게 활용할 수 있습니다.", "mvp":"국내 ETF 한 종목과 이동평균 교차 전략만 비교하는 웹 노트", "difficulty":"보통", "monetization":"프리미엄 데이터·전략 템플릿 구독"},
+        {"title":"투자 결정 일기 감사 도구", "target_user":"충동 매매를 줄이고 싶은 장기 투자자", "what":"매수 전 이유·반증 조건·보유 기간을 기록하게 하고, 이후 결과와 비교해 반복되는 편향을 리포트로 보여줍니다.", "why_now":"AI 에이전트가 매매를 대신하는 것보다 의사결정의 규율을 강화하는 보조 도구가 개인에게 안전합니다.", "mvp":"매수 전 체크리스트와 월간 후회 매매 리포트", "difficulty":"쉬움", "monetization":"개인 월 구독"}
+      ]
+    }
+  ]
+}
